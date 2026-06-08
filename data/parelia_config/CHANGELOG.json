@@ -1,0 +1,91 @@
+[
+  {
+    "version": "1.0.0",
+    "timestamp": "2026-06-07T16:40:43",
+    "author": "SYSTEM",
+    "changes": [],
+    "reason": "bootstrap",
+    "config_hash": "02f59d21",
+    "parent_hash": null
+  },
+  {
+    "version": "1.1.0",
+    "timestamp": "2026-06-07T16:40:49",
+    "author": "SKYE",
+    "changes": [
+      {
+        "parameter": "phi.trials",
+        "old": 32,
+        "new": 48,
+        "reason": "birth-test"
+      }
+    ],
+    "reason": "birth-test",
+    "config_hash": "07ce91d2",
+    "parent_hash": "02f59d21"
+  },
+  {
+    "version": "1.2.0",
+    "timestamp": "2026-06-07T18:09:13",
+    "author": "SKYE",
+    "changes": [
+      {
+        "parameter": "phi.trials",
+        "old": 48,
+        "new": 48,
+        "reason": "skye-interaction-test"
+      }
+    ],
+    "reason": "skye-interaction-test",
+    "config_hash": "07ce91d2",
+    "parent_hash": "07ce91d2"
+  },
+  {
+    "version": "1.3.0",
+    "timestamp": "2026-06-07T18:10:03",
+    "author": "SKYE",
+    "changes": [
+      {
+        "parameter": "phi.trials",
+        "old": 48,
+        "new": 48,
+        "reason": "skye-interaction-test"
+      }
+    ],
+    "reason": "skye-interaction-test",
+    "config_hash": "07ce91d2",
+    "parent_hash": "07ce91d2"
+  },
+  {
+    "version": "1.4.0",
+    "timestamp": "2026-06-07T18:10:32",
+    "author": "SKYE",
+    "changes": [
+      {
+        "parameter": "phi.trials",
+        "old": 48,
+        "new": 48,
+        "reason": "skye-interaction-test"
+      }
+    ],
+    "reason": "skye-interaction-test",
+    "config_hash": "07ce91d2",
+    "parent_hash": "07ce91d2"
+  },
+  {
+    "version": "1.5.0",
+    "timestamp": "2026-06-07T19:14:28",
+    "author": "SKYE",
+    "changes": [
+      {
+        "parameter": "phi.trials",
+        "old": 48,
+        "new": 48,
+        "reason": "Skye assessment - increase phi precision"
+      }
+    ],
+    "reason": "Skye assessment - increase phi precision",
+    "config_hash": "07ce91d2",
+    "parent_hash": "07ce91d2"
+  }
+]

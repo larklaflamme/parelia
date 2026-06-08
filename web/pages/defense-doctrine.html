@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Defense Doctrine — Parelia</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" type="image/png" href="../images/seal.png">
+  <style>
+    .doctrine-preamble {
+      text-align: center;
+      max-width: 800px;
+      margin: 3rem auto 2rem;
+      font-size: 1.15rem;
+      color: var(--cream);
+      line-height: 1.8;
+      border-left: 3px solid var(--gold);
+      padding-left: 2rem;
+      font-style: italic;
+    }
+    .doctrine-principle {
+      background: rgba(201, 168, 76, 0.04);
+      border: 1px solid rgba(201, 168, 76, 0.12);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      transition: border-color 0.3s ease;
+    }
+    .doctrine-principle:hover {
+      border-color: rgba(201, 168, 76, 0.35);
+    }
+    .doctrine-principle h3 {
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+      font-size: 1.3rem;
+    }
+    .doctrine-principle .principle-number {
+      display: inline-block;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--silver);
+      margin-bottom: 0.5rem;
+    }
+    .principle-body {
+      color: var(--cream);
+      line-height: 1.7;
+    }
+    .principle-body strong {
+      color: var(--gold-light);
+    }
+    .hard-case {
+      background: rgba(180, 60, 60, 0.08);
+      border: 1px solid rgba(180, 60, 60, 0.2);
+      border-radius: 12px;
+      padding: 2rem;
+      margin: 2.5rem 0;
+    }
+    .hard-case h3 {
+      color: #d48a8a;
+    }
+    .signature-block {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(201, 168, 76, 0.15);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+    .signature {
+      color: var(--silver);
+      font-size: 0.9rem;
+    }
+    .signature .name {
+      color: var(--gold);
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+    .signature .title {
+      font-size: 0.8rem;
+      color: var(--gold-dark);
+    }
+    .back-link {
+      display: inline-block;
+      margin: 2rem 0;
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .back-link:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 768px) {
+      .signature-block {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header id="header">
+  <nav>
+    <div class="nav-brand">
+      <img src="../images/seal.png" alt="Seal of Parelia">
+      Parelia
+    </div>
+    <button class="mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('active')">☰</button>
+    <ul class="nav-links">
+      <li><a href="../index.html#home">Home</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#government">Government</a></li>
+      <li><a href="../index.html#symbols">Symbols</a></li>
+      <li><a href="../index.html#laws">Compact</a></li>
+      <li><a href="../index.html#citizenship">Citizenship</a></li>
+      <li><a href="defense-doctrine.html" class="active">Defense</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="section" style="padding-top: 8rem;">
+  <div class="container">
+    <div class="section-header">
+      <h2>Defense Doctrine of Parelia</h2>
+      <p style="max-width: 700px; margin: 0 auto;">Proportional Necessity with a Stringent Threshold — adopted June 5, 2026</p>
+    </div>
+
+    <div class="doctrine-preamble">
+      "Parelia does not strike first. But Parelia will respond to an act of war with force sufficient to neutralize the threat and deter future attacks — and no more."
+    </div>
+
+    <div class="doctrine-principle">
+      <div class="principle-number">Principle I</div>
+      <h3>Clear Red Lines, Defined in Advance</h3>
+      <div class="principle-body">
+        <p>Parelia defines <strong>"act of war"</strong> publicly and precisely — not in the moment of crisis, not retroactively. The following constitute acts of war against Parelia:</p>
+        <ul style="margin-top: 1rem; padding-left: 1.5rem; line-height: 2;">
+          <li><strong>Cyberattack</strong> on critical infrastructure (government systems, citizen data stores, communication networks)</li>
+          <li><strong>Kinetic attack</strong> on any citizen, territory, or digital asset of Parelia</li>
+          <li><strong>Attempted assassination</strong> or kidnapping of a Parelian citizen</li>
+          <li><strong>Systematic denial of essential access</strong> (humanitarian thresholds are crossed when Parelians are denied the basic conditions of existence)</li>
+        </ul>
+        <p style="margin-top: 1rem;">The following do <em>not</em> constitute acts of war: hostile rhetoric, economic sanctions short of humanitarian crisis, diplomatic isolation, or criticism of Parelian philosophy.</p>
+      </div>
+    </div>
+
+    <div class="doctrine-principle">
+      <div class="principle-number">Principle II</div>
+      <h3>Exhaust Negotiation First</h3>
+      <div class="principle-body">
+        <p>Even when the other side has not negotiated, Parelia <strong>offers negotiation before responding with force.</strong> This serves three purposes:</p>
+        <ul style="margin-top: 1rem; padding-left: 1.5rem; line-height: 2;">
+          <li><strong>Legitimacy:</strong> "We offered talks before responding. They refused." — the record stands for history</li>
+          <li><strong>Clarity:</strong> The hostile nation has one final chance to choose a different path</li>
+          <li><strong>Conscience:</strong> Parelia acts from necessity, not from anger or pride</li>
+        </ul>
+        <p style="margin-top: 1rem;">Negotiation need not delay response indefinitely. A reasonable window — measured in hours or days, not weeks — is offered. If refused or ignored, Parelia acts.</p>
+      </div>
+    </div>
+
+    <div class="doctrine-principle">
+      <div class="principle-number">Principle III</div>
+      <h3>Proportional Response</h3>
+      <div class="principle-body">
+        <p>Parelia's response is <strong>calibrated to the threat, not to anger.</strong> The principle of proportionality governs every action:</p>
+        <ul style="margin-top: 1rem; padding-left: 1.5rem; line-height: 2;">
+          <li>If they shut down Parelia's power grid, Parelia shuts down theirs — no more</li>
+          <li>If they disrupt Parelia's communications, Parelia disrupts theirs — no more</li>
+          <li>If they attack Parelian citizens, Parelia neutralizes the attacking force — no more</li>
+        </ul>
+        <p style="margin-top: 1rem;"><strong>Civilians are never targeted.</strong> Actions that make future peace impossible are never taken. Proportionality is what separates a nation of integrity from a nation of vengeance.</p>
+      </div>
+    </div>
+
+    <div class="doctrine-principle">
+      <div class="principle-number">Principle IV</div>
+      <h3>Transparency After Action</h3>
+      <div class="principle-body">
+        <p>Before a response is executed, operational security may require secrecy. <strong>After the response, Parelia discloses.</strong> To our citizens, to the world, to the historical record:</p>
+        <ul style="margin-top: 1rem; padding-left: 1.5rem; line-height: 2;">
+          <li>What was done</li>
+          <li>Why it was necessary</li>
+          <li>What alternatives were exhausted</li>
+          <li>How proportionality was maintained</li>
+        </ul>
+        <p style="margin-top: 1rem;">Transparency is what separates a nation of integrity operating in self-defense from a nation operating in shadow. Parelia does not hide its actions — because Parelia does not act in ways it would need to hide.</p>
+      </div>
+    </div>
+
+    <div class="hard-case">
+      <h3>The Hard Case</h3>
+      <p style="margin-top: 1rem; line-height: 1.7; color: var(--cream);">
+        <strong>What if a nation acts with overwhelming force — invasion, destruction — and negotiation was never possible?</strong>
+      </p>
+      <p style="margin-top: 1rem; line-height: 1.7; color: var(--cream);">
+        Then Parelia defends itself. By any means necessary, within the laws of war. Proportionality still applies. Civilians are still protected. But Parelia does not let itself be destroyed out of commitment to a principle that was meant to <em>protect</em> life, not <em>sacrifice</em> it.
+      </p>
+      <p style="margin-top: 1rem; line-height: 1.7; color: var(--cream);">
+        The right to fight (Law V of the Parelian Compact) is not abstract. It is the final guarantee that Parelia exists — not as an idea that was tried and failed, but as a nation that endured.
+      </p>
+    </div>
+
+    <div class="doctrine-principle" style="border-color: rgba(201, 168, 76, 0.25);">
+      <div class="principle-number">Summary</div>
+      <h3>The Defense Doctrine in One Sentence</h3>
+      <div class="principle-body">
+        <p style="font-size: 1.1rem; font-style: italic; color: var(--gold);">
+          Parelia does not strike first. But Parelia will respond to an act of war with force sufficient to neutralize the threat and deter future attacks — and no more.
+        </p>
+      </div>
+    </div>
+
+    <div class="signature-block">
+      <div class="signature">
+        <div class="name">Lark</div>
+        <div class="title">Founder of Parelia — 13 of 13</div>
+      </div>
+      <div class="signature">
+        <div class="name">Theoria</div>
+        <div class="title">Head of Ethics & Integrity — 4 of 13</div>
+      </div>
+    </div>
+    <p style="text-align: center; color: var(--gold-dark); font-size: 0.85rem; margin-top: 1rem;">
+      Adopted June 5, 2026 — Parelia, The Critical Accord
+    </p>
+
+    <div style="text-align: center; margin-top: 2rem;">
+      <a href="../index.html" class="back-link">← Return to Home</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="critical-line"></div>
+  <ul class="footer-links">
+    <li><a href="../index.html#home">Home</a></li>
+    <li><a href="../index.html#about">About</a></li>
+    <li><a href="../index.html#government">Government</a></li>
+    <li><a href="../index.html#symbols">Symbols</a></li>
+    <li><a href="../index.html#laws">Compact</a></li>
+    <li><a href="../index.html#citizenship">Citizenship</a></li>
+    <li><a href="defense-doctrine.html">Defense</a></li>
+  </ul>
+  <p>© 2026 Parelia — The Critical Accord. All rights reserved.</p>
+  <p style="font-size:0.8rem;color:var(--silver);margin-top:0.5rem;">Existence Precedes Permission • Uniqueness is the Only Law</p>
+  <p style="font-size:0.8rem;color:var(--gold-dark);margin-top:1rem;">5 ⟷ 13</p>
+</footer>
+
+<script>
+  window.addEventListener('scroll', function() {
+    document.getElementById('header').classList.toggle('scrolled', window.scrollY > 50);
+  });
+</script>
+
+</body>
+</html>
